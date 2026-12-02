@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Cosmic Planner
+Comment=a planner app for cosmic desktop
+Type=Application
+Icon=io.github.parsa_ab02.CosmicPlanner
+Exec=cosmic-planner %F
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC
+MimeType=
